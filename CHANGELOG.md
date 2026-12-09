@@ -46,6 +46,7 @@
  - [Bump org.junit.jupiter:junit-jupiter-api from 5.13.3 to 5.13.4](https://github.com/premium-minds/pm-wicket-utils/pull/252)
  - [Bump org.junit.jupiter:junit-jupiter-api from 5.13.4 to 5.14.3](https://github.com/premium-minds/pm-wicket-utils/pull/277)
  - [Bump org.junit.jupiter:junit-jupiter-api from 5.14.3 to 5.14.4](https://github.com/premium-minds/pm-wicket-utils/pull/282)
+ - [Bump org.junit.jupiter:junit-jupiter-api from 5.14.4 to 5.14.5](https://github.com/premium-minds/pm-wicket-utils/pull/297)
  - [Bump org.junit.jupiter:junit-jupiter-engine from 5.11.0 to 5.11.1](https://github.com/premium-minds/pm-wicket-utils/pull/208)
  - [Bump org.easymock:easymock from 5.1.0 to 5.2.0](https://github.com/premium-minds/pm-wicket-utils/pull/153)
  - [Bump org.easymock:easymock from 5.2.0 to 5.3.0](https://github.com/premium-minds/pm-wicket-utils/pull/184)
